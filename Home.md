@@ -1,4 +1,4 @@
-This project was completed for IST 240 at Penn State University by Kurtis Miles, Nick Kenny, Victoria Foreman, and Wes Brouillette. The application is a simpsons themed video game that was meant to test concepts learned in this class. Written entirely in Java.
+This project was completed for IST 240 at Penn State University by Kurtis Miles, Nick Kenny, Victoria Foreman, and Wes Brouillette. The application is a simpsons themed video game that was meant to test concepts learned in this class. Written entirely in Java. Our group received a grade of 100% on this final project.
 
 
 **Credits**
